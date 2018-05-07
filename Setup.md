@@ -1,5 +1,3 @@
-*[i2cdetect]: The i2cdetect command returns all detected I2C devices on the bus. This can be used as a basic troubleshooting method to see if a device is at least detected by the pi.
-
 # Setup #
 
 This page describes how to set up the necessary hardware and software to create your own TacTile.
@@ -27,6 +25,7 @@ At the command line use the following commands. (Requires root privilege!)
 >//or
 >>sudo i2cdetect -y 1
 >```  
+The i2cdetect command returns all detected I2C devices on the bus. This can be used as a basic troubleshooting method to see if a device is at least detected by the pi.
 
 ## Hardware ##
 
