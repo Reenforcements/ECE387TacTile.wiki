@@ -24,6 +24,7 @@ At the command line use the following commands. (Requires root privilege!)
 >//or
 >>sudo i2cdetect -y 1
 >```  
+The i2cdetect command returns all detected I2C devices on the bus.
 
 ## Hardware ##
 
