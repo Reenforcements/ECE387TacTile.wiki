@@ -22,7 +22,7 @@ At the command line use the following commands. (Requires root privilege!)
 >sudo i2cdetect -y 0
 >//or
 >sudo i2cdetect -y 1
->```  
+```  
 
 ## Hardware ##
 
