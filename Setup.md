@@ -18,9 +18,9 @@ At the command line use the following commands. (Requires root privilege!)
 >```css
 >>sudo apt-get install i2c-tools
 >>sudo apt-get update
->>//Depending on which board revision you have what you type may differ.
+>//Depending on which board revision you have what you type may differ.
 >>sudo i2cdetect -y 0
->>//or
+>//or
 >>sudo i2cdetect -y 1
 >```  
 
