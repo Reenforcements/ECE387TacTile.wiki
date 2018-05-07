@@ -14,11 +14,11 @@ handles the zoom buttons and LED illumination. Installation instructions can be 
 
 ### SMBus
 SMBus(System Management Bus) is a communication bus that is typically used on computer mainboards and PCBs. It closely mimics I2C in the way it communicates and therefore is an easy way to implement I2C. 
-    At the command line use the following commands. (Requires root privilege!)
-       1) sudo apt-get install i2c-tools
-       2) sudo apt-get update
+>>At the command line use the following commands. (Requires root privilege!)
+       1. sudo apt-get install i2c-tools
+       2. sudo apt-get update
        Depending on which board revision you have the what you type may differ.
-       3) sudo i2cdetect -y 0
+       3. sudo i2cdetect -y 0
           or
           sudo i2cdetect -y 1
    
