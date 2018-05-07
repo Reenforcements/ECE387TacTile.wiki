@@ -8,6 +8,11 @@ This page describes how to set up the necessary hardware and software to create 
 
 Installing OpenCV 3 on a Raspberry Pi is a lengthy process. This tutorial [here](https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/).
 
+### WiringPi
+WiringPi is a pin based GPIO library for the Raspberry Pi. This is what we used for the GPIO portions of our code. It 
+handles the zoom buttons and LED illumination. 
+
+
 ## Hardware
 
 Servos and 3D printing stuff
