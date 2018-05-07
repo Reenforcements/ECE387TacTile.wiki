@@ -24,7 +24,7 @@ At the command line use the following commands. (Requires root privilege!)
 >//or
 >>sudo i2cdetect -y 1
 >```  
-*[i2cdetect]:The i2cdetect command returns all detected I2C devices on the bus. This can be used as a basic troubleshooting method to see if a device is at least detected by the pi.
+*[i2cdetect]: The i2cdetect command returns all detected I2C devices on the bus. This can be used as a basic troubleshooting method to see if a device is at least detected by the pi.
 
 ## Hardware ##
 
