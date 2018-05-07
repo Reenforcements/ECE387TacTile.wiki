@@ -4,6 +4,8 @@ The TacTile allows the visually impaired to "see" non-braille documents using a 
 
 # Image Processing
 
+The Raspberry Pi uses a library called Open Computer Vision, or OpenCV, to accomplish image capture and processing.
+![The OpenCV logo](Images/OpenCVLogo.png=250px)
 
 
 # Communication
