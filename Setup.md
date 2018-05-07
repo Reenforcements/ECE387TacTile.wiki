@@ -25,7 +25,7 @@ At the command line use the following commands. (Requires root privilege!)
 >//or
 >>sudo i2cdetect -y 1
 >```  
-The i2cdetect command returns all detected I2C devices on the bus. This can be used as a basic troubleshooting method to see if a device is at least detected by the pi.
+The i2cdetect command returns all detected I2C devices on the bus. This can be used as a basic troubleshooting method to see if a device is at least detected by the Pi.
 
 The speed of the I2C communication must also be slowed down for reliable communication. This can be done by editing the boot config with `sudo nano /boot/config.txt` and adding the line `dtparam=i2c1_baudrate=200000` to the file. If a line with `i2c1_baudrate` already exists, edit it to be `200000`. The Raspberry Pi must be rebooted for the changes to take effect.
 
