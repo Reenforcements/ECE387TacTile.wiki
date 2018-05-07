@@ -13,11 +13,9 @@ WiringPi is a pin based GPIO library for the Raspberry Pi. This is what we used 
 handles the zoom buttons and LED illumination. Installation instructions can be found [here](http://wiringpi.com/download-and-install/).
 
 ### SMBus ###
-SMBus(System Management Bus) is a communication bus that is typically used on computer mainboards and PCBs. It closely mimics I2C in the way it communicates and therefore is an easy way to implement I2C. 
->```css
->/ ******************************************************************************  
-> * At the command line use the following commands. (Requires root privilege!)  *
-> * *****************************************************************************/
+SMBus(System Management Bus) is a communication bus that is typically used on computer mainboards and PCBs. It closely mimics I2C in the way it communicates and therefore is an easy way to implement I2C.  
+At the command line use the following commands. (Requires root privilege!) 
+```css
 >sudo apt-get install i2c-tools
 >sudo apt-get update
 >//Depending on which board revision you have the what you type may differ.
@@ -25,6 +23,7 @@ SMBus(System Management Bus) is a communication bus that is typically used on co
 >//or
 >sudo i2cdetect -y 1
 ```  
+
 ## Hardware ##
 
 Servos and 3D printing stuff
