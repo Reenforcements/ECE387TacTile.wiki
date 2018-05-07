@@ -1,3 +1,5 @@
+*[i2cdetect]: The i2cdetect command returns all detected I2C devices on the bus. This can be used as a basic troubleshooting method to see if a device is at least detected by the pi.
+
 # Setup #
 
 This page describes how to set up the necessary hardware and software to create your own TacTile.
@@ -14,7 +16,7 @@ handles the zoom buttons and LED illumination. Installation instructions can be 
 
 ### SMBus ###
 SMBus(System Management Bus) is a communication bus that is typically used on computer mainboards and PCBs. It closely mimics I2C in the way it communicates and therefore is an easy way to implement I2C. 
-i2cdetect. 
+
 
 At the command line use the following commands. (Requires root privilege!) 
 >```css
@@ -25,7 +27,6 @@ At the command line use the following commands. (Requires root privilege!)
 >//or
 >>sudo i2cdetect -y 1
 >```  
-*[i2cdetect]: The i2cdetect command returns all detected I2C devices on the bus. This can be used as a basic troubleshooting method to see if a device is at least detected by the pi.
 
 ## Hardware ##
 
