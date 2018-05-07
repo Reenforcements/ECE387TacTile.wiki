@@ -21,8 +21,8 @@ SMBus(System Management Bus) is a communication bus that is typically used on co
 >sudo apt-get install i2c-tools
 >sudo apt-get update
 >//Depending on which board revision you have the what you type may differ.
->3.sudo i2cdetect -y 0
->or
+>sudo i2cdetect -y 0
+>//or
 >sudo i2cdetect -y 1
 ```  
 ## Hardware ##
