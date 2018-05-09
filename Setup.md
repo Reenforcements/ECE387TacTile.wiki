@@ -31,10 +31,18 @@ The speed of the I2C communication must also be slowed down for reliable communi
 
 ## Hardware ##
 
-### Servos
+#### "Pins"
+
+Each pin in the tactile array is actually a length of 3D printing filament. The filament is 1.75mm PLA. Filament of this specification is widely available online. Any color may be used.
+
+#### Servos
 
 The servos used in the project [can be purchased here in packs of ten](https://www.amazon.com/gp/product/B072V529YD/ref=oh_aui_search_detailpage?ie=UTF8&psc=1). They're necessary to actuate the tactile array to create different pin heights.
 
-### 3D Printing
+#### Tubing
+
+Each servo needs tubing for the filament to run from the servo to the array. This ensures the filament doesn't bow or bend along the way, making the pin heights more accurate. The tubing is low friction, encouraging smooth and low stress servo operation. This tubing can be purchased [here in packs of 10 feet.](https://www.amazon.com/gp/product/B073RF7777/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) The project uses roughly 20 feet.
+
+#### 3D Printing
 
 Most of the white pieces of plastic that you see in the project are 3D printed. The .stl files for these parts are located in the "3D CAD" directory. With these .stl files, you can 3D print the parts necessary to create your own TacTile. The parts can be 3D printed using a personal 3D printer, a printer at a local makerspace, or the .stl files can be uploaded to various 3D printing service websites to be purchased.
