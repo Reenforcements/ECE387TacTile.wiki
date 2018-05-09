@@ -31,4 +31,10 @@ The speed of the I2C communication must also be slowed down for reliable communi
 
 ## Hardware ##
 
-Servos and 3D printing stuff
+### Servos
+
+The servos used in the project [can be purchased here in packs of ten](https://www.amazon.com/gp/product/B072V529YD/ref=oh_aui_search_detailpage?ie=UTF8&psc=1).
+
+### 3D Printing
+
+Most of the white pieces of plastic that you see in the project are 3D printed. The .stl files for these parts are located in the "3D CAD" directory. With these .stl files, you can 3D print the parts necessary to create your own TacTile. The parts can be 3D printed using a personal 3D printer, a printer at a local makerspace, or the .stl files can be uploaded to various 3D printing service websites to be purchased.
