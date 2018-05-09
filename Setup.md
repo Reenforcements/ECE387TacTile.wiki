@@ -1,4 +1,3 @@
-# Setup #
 
 This page describes how to set up the necessary hardware and software to create your own TacTile.
 
