@@ -20,3 +20,4 @@ A stream of images are captured using OpenCV's `VideoCapture` class. For each im
 # Communication
 
 # Servo Control
+The "final mile" of the system is the arduino based servo array; where the data transmitted by the raspberry pi is converted into output heights. Incoming data is stored in a matrix representing the physical output system as it arrives. After the new data is stored, it is  converted from single byte intensity ratings(0 to 255) to pwm pulse lengths (0 to 4096) and sent on to the PCA9685 motor controller using an I2C connection. 
