@@ -33,7 +33,7 @@ The speed of the I2C communication must also be slowed down for reliable communi
 
 ### Servos
 
-The servos used in the project [can be purchased here in packs of ten](https://www.amazon.com/gp/product/B072V529YD/ref=oh_aui_search_detailpage?ie=UTF8&psc=1).
+The servos used in the project [can be purchased here in packs of ten](https://www.amazon.com/gp/product/B072V529YD/ref=oh_aui_search_detailpage?ie=UTF8&psc=1). They're necessary to actuate the tactile array to create different pin heights.
 
 ### 3D Printing
 
