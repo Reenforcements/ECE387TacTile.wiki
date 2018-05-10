@@ -1,8 +1,8 @@
 ### Computer Vision
-OpenCV
-Austyn Larkin
+* OpenCV
+* Austyn Larkin
 
 
 ### 3D CAD
-Austyn Larkin
-McMaster - sprocket and rack gear models.
+* Austyn Larkin
+* McMaster - sprocket and rack gear models.
