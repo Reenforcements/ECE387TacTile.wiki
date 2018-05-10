@@ -4,7 +4,7 @@ The TacTile allows the visually impaired to "see" non-braille documents using a 
 
 # Usage
 
-<How to use>
+Insert how to use here.
 
 # Image Capture and Processing
 
