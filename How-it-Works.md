@@ -27,3 +27,10 @@ into the Pi it recognizes it under the ```/dev/tty*``` directory. Then, like SMB
 
 # Servo Control
 The "final mile" of the system is the arduino based servo array; where the data transmitted by the raspberry pi is converted into output heights. Incoming data is stored in a matrix representing the physical output system as it arrives. After the new data is stored, it is  converted from single byte intensity ratings(0 to 255) to pwm pulse lengths (0 to 4096) and sent on to the PCA9685 motor controller using an I2C connection. 
+
+# Mechanical
+
+Each servo is encased in a 3D printed device that turns the rotational motion into linear motion. This linear motion is used to push each pin (colored gray in the CAD below) up and down. Each pin travels through its own tube from the top of the servo assembly to the array of pins at the top. This helps ensure the pin can't bend along the way, which would change the length that the pin extends out the top. This helps keep the pin heights more accurate.
+
+![](https://github.com/Reenforcements/ECE387TacTile/blob/master/Images/ThreeServos.png?raw=true)
+![](https://github.com/Reenforcements/ECE387TacTile/blob/master/Images/IMG_1027.jpg?raw=true)
