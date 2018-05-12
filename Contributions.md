@@ -9,7 +9,7 @@
 
 ### Serial Communication 
 * Serial communication through wiringPi library
-* I2C also (which was scraped)
+* I2C also (which was scrapped)
 * Logan Johnson
 
 ### GPIO
